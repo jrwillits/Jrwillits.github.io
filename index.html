@@ -24,6 +24,11 @@
   .arc { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size:.9rem; }
   .arc span { border:1px solid var(--line); background:#fff; border-radius:999px; padding:6px 14px; }
   ul.interests { padding-left:20px; margin:0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px 18px 16px; }
+  .card h3 { margin:6px 0 8px; font-size:1.05rem; }
+  .card p { margin:0; font-size:.95rem; color:#333a48; }
+  .kind { font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif; font-size:.72rem; text-transform:uppercase; letter-spacing:1.5px; color:var(--accent); }
   footer { margin-top:64px; color:var(--muted); font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size:.85rem; }
   @media (max-width:560px){ header h1{ font-size:2rem; } .role{ grid-template-columns:1fr; } }
 </style>
@@ -36,6 +41,7 @@
     <nav>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#portfolio">Portfolio</a>
       <a href="#education">Education</a>
       <a href="mailto:jrwillits4@gmail.com">Email</a>
       <a href="https://www.linkedin.com/in/jacqueline-willits-30672bbb">LinkedIn</a>
@@ -66,6 +72,37 @@
     <div class="role">
       <h3>Healthcare Quality Research</h3><span class="org">NCQA</span>
       <p>Conducted healthcare quality research and wrote reports on health plan and provider performance.</p>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="grid">
+      <div class="card">
+        <span class="kind">Consulting</span>
+        <h3>Healthcare strategy practicum</h3>
+        <p>Columbia Business School × Columbia medical campus practicum. Worked with a team on a live strategy question for a healthcare sponsor, from hypothesis-driven problem solving through a final readout and executive summary.</p>
+      </div>
+      <div class="card">
+        <span class="kind">Policy</span>
+        <h3>Drug pricing policy panel</h3>
+        <p>Organizing the drug pricing panel for the CBS Healthcare Conference, bringing together PBM, manufacturer and payer perspectives on Medicare negotiation, most-favored-nation pricing and PBM reform. I also lead conference sponsorship.</p>
+      </div>
+      <div class="card">
+        <span class="kind">Investing</span>
+        <h3>Health insurtech investment memo</h3>
+        <p>Wrote a venture deal memo on an early-stage health insurtech startup for the Six Chix Capital student investment group, covering the market, exit landscape and a final investment recommendation.</p>
+      </div>
+      <div class="card">
+        <span class="kind">Valuation</span>
+        <h3>Ulta Beauty: the bear case</h3>
+        <p>Built a valuation model and investment case with my team for a live bull-vs-bear "battle" in Financial Statement Analysis and Valuation, including an audit of another team's DCF.</p>
+      </div>
+      <div class="card">
+        <span class="kind">AI tools</span>
+        <h3>Email Editor skill and this site</h3>
+        <p>Built a reusable AI skill that turns rough drafts into concise, warm emails in my voice, and built this site with an AI coding agent for Generative AI for Business.</p>
+      </div>
     </div>
   </section>
 
